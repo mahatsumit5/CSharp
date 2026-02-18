@@ -1,0 +1,14 @@
+D:\c#\TestConsole_delete\bin\Debug\net8.0\TestConsole_delete.exe
+D:\c#\TestConsole_delete\bin\Debug\net8.0\TestConsole_delete.deps.json
+D:\c#\TestConsole_delete\bin\Debug\net8.0\TestConsole_delete.runtimeconfig.json
+D:\c#\TestConsole_delete\bin\Debug\net8.0\TestConsole_delete.dll
+D:\c#\TestConsole_delete\bin\Debug\net8.0\TestConsole_delete.pdb
+D:\c#\TestConsole_delete\obj\Debug\net8.0\TestConsole_delete.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\TestConsole_delete\obj\Debug\net8.0\TestConsole_delete.AssemblyInfoInputs.cache
+D:\c#\TestConsole_delete\obj\Debug\net8.0\TestConsole_delete.AssemblyInfo.cs
+D:\c#\TestConsole_delete\obj\Debug\net8.0\TestConsole_delete.csproj.CoreCompileInputs.cache
+D:\c#\TestConsole_delete\obj\Debug\net8.0\TestConsole_delete.dll
+D:\c#\TestConsole_delete\obj\Debug\net8.0\refint\TestConsole_delete.dll
+D:\c#\TestConsole_delete\obj\Debug\net8.0\TestConsole_delete.pdb
+D:\c#\TestConsole_delete\obj\Debug\net8.0\TestConsole_delete.genruntimeconfig.cache
+D:\c#\TestConsole_delete\obj\Debug\net8.0\ref\TestConsole_delete.dll
