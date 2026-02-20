@@ -12,3 +12,17 @@ D:\c#\TestConsole_delete\obj\Debug\net8.0\refint\OOP.dll
 D:\c#\TestConsole_delete\obj\Debug\net8.0\OOP.pdb
 D:\c#\TestConsole_delete\obj\Debug\net8.0\OOP.genruntimeconfig.cache
 D:\c#\TestConsole_delete\obj\Debug\net8.0\ref\OOP.dll
+D:\c#\Basics of OOP\bin\Debug\net8.0\OOP.exe
+D:\c#\Basics of OOP\bin\Debug\net8.0\OOP.deps.json
+D:\c#\Basics of OOP\bin\Debug\net8.0\OOP.runtimeconfig.json
+D:\c#\Basics of OOP\bin\Debug\net8.0\OOP.dll
+D:\c#\Basics of OOP\bin\Debug\net8.0\OOP.pdb
+D:\c#\Basics of OOP\obj\Debug\net8.0\OOP.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\Basics of OOP\obj\Debug\net8.0\OOP.AssemblyInfoInputs.cache
+D:\c#\Basics of OOP\obj\Debug\net8.0\OOP.AssemblyInfo.cs
+D:\c#\Basics of OOP\obj\Debug\net8.0\OOP.csproj.CoreCompileInputs.cache
+D:\c#\Basics of OOP\obj\Debug\net8.0\OOP.dll
+D:\c#\Basics of OOP\obj\Debug\net8.0\refint\OOP.dll
+D:\c#\Basics of OOP\obj\Debug\net8.0\OOP.pdb
+D:\c#\Basics of OOP\obj\Debug\net8.0\OOP.genruntimeconfig.cache
+D:\c#\Basics of OOP\obj\Debug\net8.0\ref\OOP.dll

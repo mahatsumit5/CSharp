@@ -1,18 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\c#\\TestConsole_delete\\",
+  "WorkspaceRootPath": "D:\\c#\\Basics of OOP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|TestConsole_delete.csproj|d:\\c#\\testconsole_delete\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|TestConsole_delete.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|d:\\c#\\testconsole_delete\\overloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|solutionrelative:overloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|TestConsole_delete.csproj|d:\\c#\\testconsole_delete\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|TestConsole_delete.csproj|solutionrelative:exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|d:\\c#\\basics of oop\\singlerespprinciple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|solutionrelative:singlerespprinciple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,21 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 1019,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 3,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Overloading.cs",
-              "DocumentMoniker": "D:\\c#\\TestConsole_delete\\Overloading.cs",
-              "RelativeDocumentMoniker": "Overloading.cs",
-              "ToolTip": "D:\\c#\\TestConsole_delete\\Overloading.cs",
-              "RelativeToolTip": "Overloading.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwC4AAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T02:17:09.335Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
@@ -51,28 +30,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Exercise.cs",
-              "DocumentMoniker": "D:\\c#\\TestConsole_delete\\Exercise.cs",
-              "RelativeDocumentMoniker": "Exercise.cs",
-              "ToolTip": "D:\\c#\\TestConsole_delete\\Exercise.cs",
-              "RelativeToolTip": "Exercise.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T02:13:11.991Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\c#\\TestConsole_delete\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\c#\\TestConsole_delete\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Title": "SingleRespPrinciple.cs",
+              "DocumentMoniker": "D:\\c#\\Basics of OOP\\SingleRespPrinciple.cs",
+              "RelativeDocumentMoniker": "SingleRespPrinciple.cs",
+              "ToolTip": "D:\\c#\\Basics of OOP\\SingleRespPrinciple.cs",
+              "RelativeToolTip": "SingleRespPrinciple.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T01:56:47.357Z",
+              "WhenOpened": "2026-02-18T04:56:45.919Z",
               "EditorCaption": ""
             }
           ]

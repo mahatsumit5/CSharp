@@ -1,18 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\c#\\TestConsole_delete\\",
+  "WorkspaceRootPath": "D:\\c#\\Basics of OOP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|TestConsole_delete.csproj|d:\\c#\\testconsole_delete\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|TestConsole_delete.csproj|solutionrelative:exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|d:\\c#\\basics of oop\\properties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|solutionrelative:properties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|d:\\c#\\testconsole_delete\\overloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|d:\\c#\\basics of oop\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|solutionrelative:exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|d:\\c#\\basics of oop\\overloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|solutionrelative:overloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|TestConsole_delete.csproj|d:\\c#\\testconsole_delete\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|TestConsole_delete.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|d:\\c#\\basics of oop\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|solutionrelative:calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|d:\\c#\\basics of oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|d:\\c#\\basics of oop\\singlerespprinciple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B91A1EC-C518-45B5-8F62-C7FE05CF6919}|OOP.csproj|solutionrelative:singlerespprinciple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,21 +34,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 1019,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Overloading.cs",
-              "DocumentMoniker": "D:\\c#\\TestConsole_delete\\Overloading.cs",
-              "RelativeDocumentMoniker": "Overloading.cs",
-              "ToolTip": "D:\\c#\\TestConsole_delete\\Overloading.cs",
-              "RelativeToolTip": "Overloading.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwDEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T02:17:09.335Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
@@ -52,27 +51,79 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Exercise.cs",
-              "DocumentMoniker": "D:\\c#\\TestConsole_delete\\Exercise.cs",
-              "RelativeDocumentMoniker": "Exercise.cs",
-              "ToolTip": "D:\\c#\\TestConsole_delete\\Exercise.cs",
-              "RelativeToolTip": "Exercise.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAAwE8AAAAzAAAAAAAAAA==",
+              "Title": "Properties.cs",
+              "DocumentMoniker": "D:\\c#\\Basics of OOP\\Properties.cs",
+              "RelativeDocumentMoniker": "Properties.cs",
+              "ToolTip": "D:\\c#\\Basics of OOP\\Properties.cs",
+              "RelativeToolTip": "Properties.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA3wAsAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T02:13:11.991Z",
+              "WhenOpened": "2026-02-18T14:27:56.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Exercise.cs",
+              "DocumentMoniker": "D:\\c#\\Basics of OOP\\Exercise.cs",
+              "RelativeDocumentMoniker": "Exercise.cs",
+              "ToolTip": "D:\\c#\\Basics of OOP\\Exercise.cs",
+              "RelativeToolTip": "Exercise.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAUwHYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T14:26:42.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "D:\\c#\\Basics of OOP\\Calculator.cs",
+              "RelativeDocumentMoniker": "Calculator.cs",
+              "ToolTip": "D:\\c#\\Basics of OOP\\Calculator.cs",
+              "RelativeToolTip": "Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T14:26:34.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\Basics of OOP\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\c#\\Basics of OOP\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T14:26:30.178Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\c#\\TestConsole_delete\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\c#\\TestConsole_delete\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Title": "Overloading.cs",
+              "DocumentMoniker": "D:\\c#\\Basics of OOP\\Overloading.cs",
+              "RelativeDocumentMoniker": "Overloading.cs",
+              "ToolTip": "D:\\c#\\Basics of OOP\\Overloading.cs",
+              "RelativeToolTip": "Overloading.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-18T01:56:47.357Z",
+              "WhenOpened": "2026-02-18T14:26:20.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SingleRespPrinciple.cs",
+              "DocumentMoniker": "D:\\c#\\Basics of OOP\\SingleRespPrinciple.cs",
+              "RelativeDocumentMoniker": "SingleRespPrinciple.cs",
+              "ToolTip": "D:\\c#\\Basics of OOP\\SingleRespPrinciple.cs",
+              "RelativeToolTip": "SingleRespPrinciple.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:56:45.919Z",
               "EditorCaption": ""
             }
           ]

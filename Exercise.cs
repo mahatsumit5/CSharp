@@ -97,4 +97,48 @@ namespace OOP.exercise
         }
 
     }
+
+    //Properties
+    public class Order
+    {
+
+        private string _item;
+
+        private DateTime _date;
+
+
+        public string Item { get; private set; }
+
+
+        public DateTime Date
+        {
+            get => _date;
+
+
+        }
+        public Order(string item, DateTime date)
+        {
+            _item = item;
+            _date = date;
+        }
+    }
+
+
+    public class NumberToDayOfWeekTranslator
+    {
+        public static string Translate(int num)
+        {
+            return num switch
+            {
+                1 => "Monday",
+                2 => "Tuesday",
+                3 => "Wednesday",
+                4 => "Thursday",
+                5 => "Friday",
+                6 => "Saturday",
+                7 => "Sunday",
+                _ => "Invalid day of the week",
+            };
+        }
+    }
 }
